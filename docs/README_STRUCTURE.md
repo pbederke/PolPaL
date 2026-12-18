@@ -378,7 +378,7 @@ api/
 │       └── entries/route.ts            # GET — paginated entries for a version
 
 ├── wikidata-color/route.ts             # GET — fetch entity colour from Wikidata by QID
-└── wikidata-logo/route.ts              # GET — fetch entity logo from Wikidata by QID
+└── wikidata-logo/route.ts              # DISABLED — responds 404; implementation retained in comments
 ```
 
 ---

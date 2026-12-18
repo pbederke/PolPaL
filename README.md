@@ -42,23 +42,23 @@ To run PolPaL locally, see the [Initial setup guide](docs/README_INITIAL_SETUP.m
 
 | Layer | Technology |
 |---|---|
-| Framework | Next.js 16.4.3 (App Router) |
+| Framework | Next.js 16.4.6 (App Router) |
 | Language | TypeScript 6.0.3 |
 | Database | PostgreSQL 17 |
 | DB Client | pg 8.16.3 |
-| ORM | Prisma 7.10 (driver adapter: `@prisma/adapter-pg`) |
+| ORM | Prisma Client and driver adapter 7.10.0; Prisma CLI 7.10.1 |
 | Containerisation | Docker (Node 24 Alpine) + Docker Compose |
-| UI | React 19.2.8, Tailwind CSS 4.3, shadcn/ui, Radix UI, Lucide icons |
-| Charts | Recharts 3.10 |
-| Auth | JWT (`jose` 6.2), bcrypt 6, HTTP-only cookies |
-| Validation | Zod 4.6 |
-| Email | Nodemailer 10.3 |
-| Logging | Pino 10.3 |
-| Rate Limiting | rate-limiter-flexible 11.2 |
+| UI | React 19.2.8, Tailwind CSS 4.3.3, shadcn/ui, Radix UI, Lucide icons |
+| Charts | Recharts 3.10.1 |
+| Auth | JWT (`jose` 6.2.4), bcrypt 6.0.0, HTTP-only cookies |
+| Validation | Zod 4.6.7 |
+| Email | Nodemailer 10.3.1 |
+| Logging | Pino 10.3.1 |
+| Rate Limiting | rate-limiter-flexible 11.2.0 |
 | CSV handling | PapaParse 5.5.4 |
-| Markdown | react-markdown 10, react-syntax-highlighter 16 |
-| Testing | Vitest 5.0 |
-| Linting | ESLint 9 |
+| Markdown | react-markdown 10.1.0, react-syntax-highlighter 16.1.1 |
+| Testing | Vitest 5.1.2 (`@vitest/coverage-v8` 5.1.2) |
+| Linting | ESLint 9.39.5 |
 | Misc | disposable-email-detector, country-flag-icons |
 
 Full details: [docs/README_TECH_STACK](docs/README_TECH_STACK.md)
