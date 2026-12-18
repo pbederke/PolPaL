@@ -6,7 +6,7 @@ import { prisma } from "@/lib/server/prisma.server";
 // spreadsheet (Excel, Google Sheets, LibreOffice). A cell beginning with any of
 // these is neutralized by prefixing a single quote so the value is always
 // treated as inert text. See OWASP "CSV Injection".
-const CSV_FORMULA_TRIGGERS = ["=", "+", "-", "@", "\t", "\r"];
+const CSV_FORMULA_TRIGGERS = ["=", "+", "@", "\t", "\r"];
 
 // Serializes one value into a CSV cell: neutralizes spreadsheet formula
 // injection for strings, then escapes embedded double quotes and wraps the

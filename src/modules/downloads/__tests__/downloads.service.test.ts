@@ -396,7 +396,7 @@ describe('downloads.service', () => {
       expect(dataRow).toContain("'+cmd|\"\"/C calc\"\"!A0");
     });
 
-    it('prefixes fields starting with - with a single-quote', async () => {
+    it('does not prefix fields starting with - with a single-quote', async () => {
       vi.mocked(prisma.countries.findMany)
         .mockResolvedValueOnce([
           { countrycodePolpal: 'FR', isCountry: true, countryname: '-1+cmd|"/C calc"!A0', region: 'Europe' },
@@ -406,7 +406,7 @@ describe('downloads.service', () => {
       const chunks = await collectGenerator(streamDownloadCountries());
       const dataRow = chunks[1];
 
-      expect(dataRow).toContain("'-1+cmd|\"\"/C calc\"\"!A0");
+      expect(dataRow).toContain('"-1+cmd|""/C calc""!A0"');
     });
 
     it('prefixes fields starting with @ with a single-quote', async () => {

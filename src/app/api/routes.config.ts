@@ -219,6 +219,6 @@ export const ROUTES: RouteConfig[] = [
   { path: '/api/report-tickets/[ticketId]', method: 'DELETE', loggedIn: true, roles: ['ADMIN', 'DATAMANAGER', 'EDITOR', 'CONTRIBUTOR', 'USER'], requiresApproval: true },
   { path: '/api/report-tickets/[ticketId]', method: 'PATCH',  loggedIn: true, roles: ['ADMIN', 'DATAMANAGER', 'EDITOR'],                        requiresApproval: true },
   // WIKIDATA LOGO
-  { path: '/api/wikidata-logo',  method: 'GET', loggedIn: false, roles: null, requiresApproval: false },
+  // { path: '/api/wikidata-logo',  method: 'GET', loggedIn: false, roles: null, requiresApproval: false },
   { path: '/api/wikidata-color', method: 'GET', loggedIn: false, roles: null, requiresApproval: false },
 ];

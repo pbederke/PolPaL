@@ -649,7 +649,7 @@ export default function UploadCsvEntries() {
         const chunk = parsedEntries.slice(start, end);
 
         try {
-          const res = await fetch(`/api/entries/import/`, {
+          const res = await fetch(`/api/entries/import`, {
             method: "POST",
             credentials: "include",
             headers: { "Content-Type": "application/json" },
