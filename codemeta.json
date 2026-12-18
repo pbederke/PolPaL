@@ -55,7 +55,7 @@
         "https://www.prisma.io/",
         "https://www.postgresql.org/"
     ],
-    "version": "1.0.0",
+    "version": "1.0.1",
     "continuousIntegration": "https://github.com/pbederke/PolPaL_test/actions",
     "developmentStatus": "wip",
     "funding": "OSCARS 1st Open Call for Open Science Projects and Services",

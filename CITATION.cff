@@ -8,7 +8,7 @@ authors:
   given-names: "Lea"
   orcid: "https://orcid.org/0000-0002-8961-6420"
 title: "PolPaL - Political Party Links"
-version: 1.0.0
+version: 1.0.1
 doi: 
 date-released: 2026-05-22
 url: "https://github.com/pbederke/PolPaL"
